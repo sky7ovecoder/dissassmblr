@@ -1,0 +1,13 @@
+; x86/x64 mira-asm - Intel syntax
+
+start:
+    mov rax, 0xdeadbeefc0dedead
+    mov rcx, 0x1337
+    mov rdx, 0x1
+    xor r8, r8
+    call rax
+    jmp exit
+exit:
+    mov eax, 1
+    ret
+покачто архитектуры апм и рпм AND MPIS  не работают но будут добавлены в будущем)
